@@ -6,20 +6,8 @@ hero:
   tagline: 把极限、导数、积分、几何应用和微分方程讲清楚
   actions:
     - theme: brand
-      text: 变量与函数
+      text: 开始学习
       link: /1-variable-function
-    - theme: alt
-      text: 数列的极限
-      link: /1-sequence-limit
-    - theme: alt
-      text: 定积分的概念
-      link: /4-definite-integral-concept
-    - theme: alt
-      text: 定积分的几何应用
-      link: /5-1-differential-element
-    - theme: alt
-      text: 微分方程
-      link: /6-1-ode-basics
 features:
   - title: 结构清晰
     details: 按高等数学的核心章节整理内容，想查哪一块都比较容易。
