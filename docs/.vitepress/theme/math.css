@@ -1,0 +1,8 @@
+/* Give tall radicals and stacked rows room inside the horizontal scroll area. */
+.vp-doc mjx-container[display="true"] {
+  padding-block: 0.4em;
+}
+
+.vp-doc mjx-container[display="true"] > svg {
+  display: block;
+}
